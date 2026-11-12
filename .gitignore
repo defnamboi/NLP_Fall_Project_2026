@@ -1,0 +1,15 @@
+.venv/
+venv/
+env/
+
+__pycache__/
+*.pt
+*.pth
+
+.env
+
+# Datasets
+pretrain.txt
+
+XNLI-1.0/
+XNLI-MT-1.0/
