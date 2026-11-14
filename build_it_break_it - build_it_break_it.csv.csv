@@ -1,9 +1,9 @@
 Premise,Hypothesis,Label
-"The chef did not burn the soup.","The soup was burned by the chef.",contradiction
-"Every student in the lab submitted a paper to ACL.","Some students in the lab submitted a paper to ACL.",entailment
-"Maria bought three apples and two pears.","Maria bought five pieces of fruit.",entailment
-"The lawyer questioned the doctor.","The doctor questioned the lawyer.",neutral
-"The museum is closed on Mondays.","The museum is popular with tourists.",neutral
+"Emma owns three dogs.","Emma has at least one dog.",entailment
+"The shop is open from Monday to Friday.","The shop is open on Saturday.",neutral
+"James did not attend the football match.","James watched the football match at the stadium.",contradiction
+"Lisa bought a red dress.","Lisa bought a red skirt.",neutral
+"All the students passed the exam.","No students failed the exam.",entailment
 "Despite initially denying any involvement, the witness eventually admitted that she had seen the suspect enter the building.","The witness eventually confirmed having seen the suspect at the building.",entailment
 "John slipped on a banana in his dream. He later woke up and realised it was just a dream.","John did not physically slip on a banana in real life.",entailment
 "All researchers except Daniel submitted their reports before the deadline.","Daniel was the only researcher who did not submit his report before the deadline.",entailment
