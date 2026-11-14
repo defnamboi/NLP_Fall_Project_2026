@@ -1,6 +1,21 @@
 Premise,Hypothesis,Label
-The chef did not burn the soup.,The soup was burned by the chef.,contradiction
-Every student in the lab submitted a paper to ACL.,Some students in the lab submitted a paper to ACL.,entailment
-Maria bought three apples and two pears.,Maria bought five pieces of fruit.,entailment
-The lawyer questioned the doctor.,The doctor questioned the lawyer.,neutral
-The museum is closed on Mondays.,The museum is popular with tourists.,neutral
+"The chef did not burn the soup.","The soup was burned by the chef.",contradiction
+"Every student in the lab submitted a paper to ACL.","Some students in the lab submitted a paper to ACL.",entailment
+"Maria bought three apples and two pears.","Maria bought five pieces of fruit.",entailment
+"The lawyer questioned the doctor.","The doctor questioned the lawyer.",neutral
+"The museum is closed on Mondays.","The museum is popular with tourists.",neutral
+"Despite initially denying any involvement, the witness eventually admitted that she had seen the suspect enter the building.","The witness eventually confirmed having seen the suspect at the building.",entailment
+"John slipped on a banana in his dream. He later woke up and realised it was just a dream.","John did not physically slip on a banana in real life.",entailment
+"All researchers except Daniel submitted their reports before the deadline.","Daniel was the only researcher who did not submit his report before the deadline.",entailment
+"David submitted his assignment two hours before the deadline.","David submitted his assignment after the deadline.",contradiction
+"Tom left his only umbrella at home.","Tom brought his umbrella to work.",contradiction
+"The cat hid underneath the sofa.","The cat was sitting on top of the sofa.",contradiction
+"Peter is older than David.","David is older than Peter.",contradiction
+"Alice passed her driving test on Monday.","Alice owns a car.",neutral
+"The train arrived earlier than expected.","The train arrived late.",contradiction
+"The flight departed at 8 AM.","The flight arrived on time.",neutral
+"Every passenger on the bus had a valid ticket.","All passengers on the bus had tickets.",entailment
+"The library does not admit visitors on Sundays.","Visitors cannot enter the library on Sundays.",entailment
+"Neither John nor Peter attended the meeting.","John did not attend the meeting.",entailment
+"The train stopped at every station along the route.","The train stopped at the final station.",entailment
+"The restaurant has a vegetarian menu.","The restaurant serves vegan dishes.",neutral
