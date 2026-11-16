@@ -1,6 +1,6 @@
 Premise,Hypothesis,Label
 "Emma owns three dogs.","Emma has at least one dog.",entailment
-"The shop is open from Monday to Friday.","The shop is open on Saturday.",neutral
+"The shop is open from Monday to Friday.","The shop is open on Saturday.",contradiction
 "James did not attend the football match.","James watched the football match at the stadium.",contradiction
 "Lisa bought a red dress.","Lisa bought a red skirt.",neutral
 "All the students passed the exam.","No students failed the exam.",entailment
