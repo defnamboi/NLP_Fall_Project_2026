@@ -1,0 +1,21 @@
+Premise,Hypothesis,Label
+"Emma owns three dogs.","Emma has at least one dog.",entailment
+"The shop is open from Monday to Friday.","The shop is open on Saturday.",contradiction
+"James did not attend the football match.","James watched the football match at the stadium.",contradiction
+"Lisa bought a red dress.","Lisa bought a red skirt.",neutral
+"All the students passed the exam.","No students failed the exam.",entailment
+"Despite initially denying any involvement, the witness eventually admitted that she had seen the suspect enter the building.","The witness eventually confirmed having seen the suspect at the building.",entailment
+"John slipped on a banana in his dream. He later woke up and realised it was just a dream.","John did not physically slip on a banana in real life.",entailment
+"All researchers except Daniel submitted their reports before the deadline.","Daniel was the only researcher who did not submit his report before the deadline.",entailment
+"David submitted his assignment two hours before the deadline.","David submitted his assignment after the deadline.",contradiction
+"Tom left his only umbrella at home.","Tom brought his umbrella to work.",contradiction
+"The cat hid underneath the sofa.","The cat was sitting on top of the sofa.",contradiction
+"Peter is older than David.","David is older than Peter.",contradiction
+"Alice passed her driving test on Monday.","Alice owns a car.",neutral
+"The train arrived earlier than expected.","The train arrived late.",contradiction
+"The flight departed at 8 AM.","The flight arrived on time.",neutral
+"Every passenger on the bus had a valid ticket.","All passengers on the bus had tickets.",entailment
+"The library does not admit visitors on Sundays.","Visitors cannot enter the library on Sundays.",entailment
+"Neither John nor Peter attended the meeting.","John did not attend the meeting.",entailment
+"The train stopped at every station along the route.","The train stopped at the final station.",entailment
+"The restaurant has a vegetarian menu.","The restaurant serves vegan dishes.",neutral
