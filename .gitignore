@@ -15,3 +15,5 @@ XNLI-1.0/
 XNLI-MT-1.0/
 best_model/
 .ipynb_checkpoints/
+task3_outputs/
+kaggle_submission/*
