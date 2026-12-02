@@ -15,8 +15,7 @@ NLI labels: `0` = entailment, `1` = contradiction, `2` = neutral. Classification
 | `default_final_project.ipynb` | Tasks 1 and 2 (starter notebook, completed), plus the starter's multilingual cross-lingual analysis |
 | `config.py`, `utils.py`, `optimizer_test.npy` | Shared starter code and the AdamW reference weights used by the checks |
 | `build_it_break_it - build_it_break_it.csv.csv` | Our Build-it-Break-it test cases |
-| `task3/` | Task 3 (efficient fine-tuning): notebook, model, utilities, tests, requirements, notes |
-| `task3/TASK3_REPORT_SUMMARY.md`, `task3/TASK3_SESSION_NOTES.md` | Task 3 results and analysis write-ups |
+| `task3/` | Task 3 (efficient fine-tuning): notebook, model, utilities, tests, requirements |
 
 ---
 
@@ -92,7 +91,7 @@ A quick trial on a fixed, label-stratified 10% subset (39,269 examples), run bef
 
 **Limitations:** single seed; only LoRA's learning rate was tuned (on the 10% subset); validation and test disagree on close calls because the 2,490-example validation set is small; float32 and batch size 4 were inherited from Task 2.
 
-Full tables, per-label results, significance tests and analysis: [`task3/TASK3_REPORT_SUMMARY.md`](task3/TASK3_REPORT_SUMMARY.md) and [`task3/TASK3_SESSION_NOTES.md`](task3/TASK3_SESSION_NOTES.md).
+Per-label results, confusion matrices and the full analysis are in the final report; the results above come from `task3/task3_experiments.ipynb` (summary tables are written to `task3/task3_outputs/experiment_v1/`). The two LoRA r=8 10% test accuracies were evaluated afterwards with the notebook's `final_test` function and are not part of its section 9 output.
 
 ### Reproducing Task 3
 
